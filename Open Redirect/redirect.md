@@ -15,11 +15,7 @@ The application uses the `url` query parameter to determine the browser's redire
 2. Observe the browser navigating to `https://www.postgresql.org/about/news/`.
 3. Repeat the request with Burp Suite Proxy enabled.
 4. Inspect the destination supplied through the `url` parameter.
-5. Modify the destination using the following URL and forward the request:
-   ```text
-   https://redirect.pwnedbox.site/?url=https://bing.com
-   ```
-6. Verify that the browser navigates to Bing.
+5. Verify that the browser navigates to Bing.
 
 ## POC (Proof of Concept)
 
