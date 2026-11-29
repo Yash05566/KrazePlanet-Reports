@@ -16,23 +16,13 @@ According to the reported behavior, completing the consent process redirects the
 4. Inspect the consent page and verify that Bing is displayed as the callback destination.
 5. Select **Authorize** using an authorized test account and check whether the browser reaches Bing with `code` and `state` parameters.
 
-## POC (Proof of Concept)
-
-**HTTP Method:** GET
-
-**Affected Parameter:** `redirect_uri`
-
-### Payload Used
-
-```text
-https://bing.com
-```
-
 ### Crafted URL
 
 ```text
 https://manipulating.pwnedbox.site/oauth/authorize?client_id=lichess4545&redirect_uri=https://bing.com
 ```
+
+## POC (Proof of Concept)
 
 ### Observed Result
 
@@ -40,15 +30,19 @@ The supplied report describes the external callback being accepted during consen
 
 **Screenshot 1:** Application landing page displaying the Lichess authentication option.
 
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/8ad399e6-41ec-4161-a8d4-25b014f4dd9f" />
 
-**Screenshot 2:** Modified authorization request containing an external callback address.
+**Screenshot 2:** Modified authorization request containing the external redirect_uri.
 
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/a3c20de3-af5d-47bb-8d45-53eeb8411a67" />
 
 **Screenshot 3:** OAuth consent interface displaying the supplied destination.
 
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/c0e63127-4ad4-4009-b717-bfcb8446c0f1" />
 
 **Screenshot 4:** External website reached after authorization, with OAuth parameters in the address bar.
 
+<img width="959" height="507" alt="image" src="https://github.com/user-attachments/assets/a8bed26a-a6fd-4750-8b0f-a96b5bc820c5" />
 
 ## Impact
 
