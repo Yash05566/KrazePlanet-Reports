@@ -27,15 +27,19 @@ https://expedia.pwnedbox.site/?logout=https://www.bing.com
 
 **Screenshot 1:** Account navigation displaying the sign-out action.
 
+<img width="959" height="506" alt="image" src="https://github.com/user-attachments/assets/bdee4649-8a74-4d2e-a213-d3a040cefc67" />
 
 **Screenshot 2:** Original logout request containing the `?logout=1` parameter.
 
+<img width="959" height="446" alt="image" src="https://github.com/user-attachments/assets/fd7bfb36-5131-4449-881d-e7ce6d48773d" />
 
 **Screenshot 3:** Modified logout URL specifying an external destination.
 
+<img width="959" height="374" alt="image" src="https://github.com/user-attachments/assets/1a7181e1-0092-4348-8d48-cb703e638033" />
 
 **Screenshot 4:** Browser navigation to Bing confirming the external redirect.
 
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/3f384f87-86dc-4a9a-b71b-9a341fe57217" />
 
 ## Impact
 - Trusted application links may be abused to direct users to phishing or malicious websites.
