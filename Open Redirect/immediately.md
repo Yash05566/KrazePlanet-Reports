@@ -4,7 +4,9 @@ Open Redirect Through the `next` Parameter in the Login Flow
 ## Description
 **Affected URL:** https://immediately.pwnedbox.site/
 
-The login endpoint accepts a user-supplied destination through the `next` parameter. Insufficient redirect validation allows an external destination to be supplied, potentially redirecting users outside the trusted application after authentication.
+The application is vulnerable to an Open Redirect through the `next` parameter in its login functionality. Due to insufficient validation of user-supplied redirect destinations, an external URL can be provided to redirect users outside the trusted application after authentication.
+
+The redirect mechanism fails to properly handle URL paths containing multiple forward slashes. A specially crafted value can therefore be interpreted by the browser as an external destination rather than a legitimate internal path. This behavior could allow attackers to abuse trusted application URLs for phishing and social engineering attacks.
 
 ## Steps to Reproduce
 
