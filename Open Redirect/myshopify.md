@@ -16,15 +16,13 @@ The logout workflow accepts a user-controlled destination through the `return_ur
 3. Observe the destination selected by the logout workflow.
 4. Verify whether the browser ultimately reaches `https://bing.com` through the configured redirect.
 
-## POC (Proof of Concept)
-
 **Payload Used:**
 
 ```text
 https://myshopify.pwnedbox.site/account/logout?return_url=https://checkout.shopify.com/yash
 ```
 
-**Expected Result:** The browser reaches the external destination through the configured redirect chain. Confirm this result independently using the matching lab configuration.
+## POC (Proof of Concept)
 
 **Screenshot 1:** Aurora storefront and access to the administration area.
 
