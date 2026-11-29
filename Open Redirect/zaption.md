@@ -10,39 +10,37 @@ The logout endpoint accepts a user-controlled destination through the `returnTo`
 
 1. Open the following URL in a browser:
    ```text
-   https://zaption.pwnedbox.site/logout?returnTo=/%2f%5c%5c%2fbing%2ecom%2f
+   https://zaption.pwnedbox.site/
    ```
 2. Inspect the redirect response using Burp Suite.
-3. Verify the HTTP `302 Found` status and the `Location: ///bing.com/` response header.
+3. Verify the HTTP `302 Found` status and the redirected response header.
 4. Confirm that the browser follows the redirect to Bing.
-
-## POC (Proof of Concept)
-
-**Affected Domain:** https://zaption.pwnedbox.site/
 
 **Payload Used:**
 
 ```text
-https://zaption.pwnedbox.site/logout?returnTo=/%2f%5c%5c%2fbing%2ecom%2f
+https://zaption.pwnedbox.site/logout?returnTo=//\\/bing.com/
 ```
+
+## POC (Proof of Concept)
 
 **Reported Result:** HTTP `302 Found` with `Location: ///bing.com/`, followed by navigation to Bing.
 
 **Screenshot 1:** Authenticated Zaption account displaying the logout option.
 
-
+<img width="959" height="505" alt="image" src="https://github.com/user-attachments/assets/9988bdf1-6877-43d0-a4fa-4c50c3433ee4" />
 
 **Screenshot 2:** Burp Suite evidence of the redirect response and external Location header.
 
-
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/465af993-952a-4e44-b145-c1c5b1bdd1b7" />
 
 **Screenshot 3:** Encoded redirect destination supplied through the returnTo parameter.
 
+<img width="959" height="504" alt="image" src="https://github.com/user-attachments/assets/26d68d7a-8d10-4859-aa79-0ad11888921e" />
 
+**Screenshot 4:** Successful navigation to Bing following redirect.
 
-**Screenshot 4:** Successful navigation to Bing following the logout redirect.
-
-
+<img width="959" height="506" alt="image" src="https://github.com/user-attachments/assets/0f19e843-a804-4066-80d6-f106026e99b9" />
 
 ## Impact
 
