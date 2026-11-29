@@ -1,5 +1,5 @@
 ## Title
-Open Redirect Through the `next` Parameter in the Login Flow
+Open Redirect Through the `next` Parameter in the Login Flow.
 
 ## Description
 **Affected URL:** https://immediately.pwnedbox.site/
@@ -37,6 +37,7 @@ https://immediately.pwnedbox.site/accounts/login/?next=///bing.com
 - Trusted application links could be misused in social engineering campaigns.
 - Users may be directed to fraudulent websites designed to collect credentials or sensitive information.
 - Abuse of the redirect mechanism could undermine confidence in the application domain.
+- Attackers could exploit the post-authentication redirect to lead users to fraudulent login pages, increasing the likelihood of credential theft by taking advantage of users' trust in the legitimate authentication process.
 
 ## Remediation
 
