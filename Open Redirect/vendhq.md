@@ -15,29 +15,29 @@ Differences in how URL paths are interpreted by the application and browser may 
 3. Inspect the captured traffic and check for an HTTP `302 Found` response.
 4. Examine the redirect destination and verify whether the browser navigates to Bing instead of remaining within the application.
 
-## POC (Proof of Concept)
-
 ### Payload Used
 
 ```text
-https://vendhq.pwnedbox.site/\\\bing.com
+https://vendhq.pwnedbox.site////bing.com
 ```
+
+## POC (Proof of Concept)
 
 **Screenshot 1:** Target homepage with the corresponding HTTP request captured in Burp Suite.
 
-
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/67e7e97e-6f5f-478f-8bfd-3b92b70b63e1" />
 
 **Screenshot 2:** Intruder response results displaying HTTP 302 status codes for tested path variations.
 
+<img width="959" height="499" alt="image" src="https://github.com/user-attachments/assets/5a20b511-ea8c-4dfa-8ac0-3ae1ce1985d5" />
 
+**Screenshot 3:** URL address bar containing the crafted backslash-based URL.
 
-**Screenshot 3:** Browser address bar containing the crafted backslash-based URL.
-
-
+<img width="959" height="502" alt="image" src="https://github.com/user-attachments/assets/61484e9f-a156-4911-bd27-82c2598e5903" />
 
 **Screenshot 4:** External Bing page displayed following the redirect.
 
-
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/2c8ce5b7-c4d4-490a-9d0d-6100b3dbdba6" />
 
 ## Impact
 
