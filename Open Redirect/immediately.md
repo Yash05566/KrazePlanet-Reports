@@ -21,16 +21,13 @@ The login endpoint accepts a user-supplied destination through the `next` parame
 https://immediately.pwnedbox.site/accounts/login/?next=///bing.com
 ```
 
-**Screenshot 1:** Authentication interface and intercepted request containing the `next` parameter.
-
-
-
 **Screenshot 2:** Browser address bar displaying the modified redirect URL.
 
-
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/dc0b96a6-ae07-4d09-94df-59db9e5bd51f" />
 
 **Screenshot 3:** External destination displayed following the login flow.
 
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/b4712a7e-fa87-448b-844f-2615311d91ff" />
 
 
 ## Impact
