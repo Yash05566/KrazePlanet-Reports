@@ -9,15 +9,8 @@ The application processes crafted URL paths containing backslashes as external r
 ## Steps to Reproduce
 
 1. Visit https://stranger.pwnedbox.site/ and view the homepage.
-2. Open the following URL or submit the request using Burp Suite Repeater:
-
-   ```text
-   https://stranger.pwnedbox.site/\\//bing.com/
-   ```
-
-3. Observe the reported HTTP 302 Found response.
-4. Inspect the `Location` response header for the external destination.
-5. Verify whether the browser navigates to Bing.
+2. Observe the reported HTTP 302 Found response.
+3. Verify whether the browser navigates to Bing.
 
 ## POC (Proof of Concept)
 
@@ -26,24 +19,25 @@ The application processes crafted URL paths containing backslashes as external r
 **Payload Used:**
 
 ```text
-https://stranger.pwnedbox.site/\\//bing.com/
+https://stranger.pwnedbox.site//\\/bing.com/
 ```
 
-**Screenshot 1:** Target application homepage before redirect testing.
+**Screenshot 1:** application homepage.
 
-
+<img width="959" height="507" alt="image" src="https://github.com/user-attachments/assets/341cbf6a-87a0-4c13-a08c-0cf31a195d1a" />
 
 **Screenshot 2:** Burp Suite Intruder results displaying redirect responses.
 
-
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/f8edc53c-82dc-4296-b99b-8b0a6277ab6e" />
+<img width="959" height="502" alt="image" src="https://github.com/user-attachments/assets/23997297-fca4-41da-b707-d3dcee638669" />
 
 **Screenshot 3:** Modified URL containing backslashes and an external hostname.
 
-
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/006d570f-f324-45fe-b42c-ad05330f18b1" />
 
 **Screenshot 4:** External Bing page confirming successful redirection.
 
-
+<img width="959" height="500" alt="image" src="https://github.com/user-attachments/assets/1e88687b-88d2-4830-ad89-77f65804e63b" />
 
 ## Impact
 
