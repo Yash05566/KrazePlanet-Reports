@@ -44,8 +44,6 @@ The supplied test description reports an external XSS callback associated with t
 
 **Screenshot 6: Proof-of-execution activity recorded during authorized testing.**
 
-<img width="959" height="506" alt="image" src="https://github.com/user-attachments/assets/41989942-8175-42d2-ae8c-cfb06148ca24" />
-
 
 **Screenshot 7: Additional execution evidence associated with the reviewed case.**
 
