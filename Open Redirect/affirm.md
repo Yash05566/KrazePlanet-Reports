@@ -10,13 +10,11 @@ The application processes an alternative URL path format as an external redirect
 
 1. Open the following URL in the browser:
    ```text
-   https://affirm.pwnedbox.site///bing.com?category=product&page=1
+   https://affirm.pwnedbox.site/
    ```
 2. Inspect the HTTP response and confirm the 302 status code.
 3. Verify that the `Location` header contains `///bing.com?category=product&page=1`.
 4. Confirm that the browser navigates to Bing.
-
-## POC (Proof of Concept)
 
 **Payload Used:**
 
@@ -24,28 +22,23 @@ The application processes an alternative URL path format as an external redirect
 https://affirm.pwnedbox.site///bing.com?category=product&page=1
 ```
 
-**Reported Response:**
-
-```http
-HTTP/1.1 302 Found
-Location: ///bing.com?category=product&page=1
-```
+## POC (Proof of Concept)
 
 **Screenshot 1:** Affirm application and the intercepted HTTP request in Burp Suite.
 
-
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/e97c32ba-b7dc-43e3-8827-b184dac55bf2" />
 
 **Screenshot 2:** Burp Intruder response displaying the redirect status and external Location header.
 
-
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/a8e0d8b1-1607-428b-a886-19294d4712f1" />
 
 **Screenshot 3:** Modified URL containing the external destination in the browser address bar.
 
-
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/5acc5b51-23ab-4a36-b229-926ceb9d5382" />
 
 **Screenshot 4:** Successful navigation to Bing following the redirect.
 
-
+<img width="959" height="505" alt="image" src="https://github.com/user-attachments/assets/646f14c1-bd9e-49e7-881b-7d5ec82db1b5" />
 
 ## Impact
 
