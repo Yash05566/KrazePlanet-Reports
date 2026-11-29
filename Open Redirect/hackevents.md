@@ -14,25 +14,29 @@ The `/redirect` endpoint accepts a destination through the user-controlled `url`
 4. Inspect the `Location` header for the external destination.
 5. Confirm whether the browser navigates to `https://bing.com`.
 
-## POC (Proof of Concept)
-
 ### Payload Used
 
 ```text
-https://hackevents.pwnedbox.site/redirect?url=https%3A%2F%2Fbing.com
+https://hackevents.pwnedbox.site/redirect?url=/\\/bing.com/
 ```
+
+## POC (Proof of Concept)
 
 **Screenshot 1:** Event platform with the redirect request recorded in Burp Suite.
 
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/6d0ff7b2-667d-4176-a1e9-5e3e9a2d428b" />
 
 **Screenshot 2:** Intruder results displaying HTTP 302 redirect responses.
 
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/5cc9d3e1-1f40-40ac-867b-d7939afb5bd3" />
 
-**Screenshot 3:** Browser address bar containing the crafted redirect URL.
+**Screenshot 3:** Copy redirect URL.
 
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/ce1b93ee-28c8-4905-a20d-714c610311d0" />
 
 **Screenshot 4:** External Bing page displayed following the redirect.
 
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/6193b0b4-d193-4cc6-8b01-071d26227726" />
 
 ## Impact
 
