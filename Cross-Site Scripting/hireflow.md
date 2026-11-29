@@ -44,9 +44,11 @@ HireFlow's recruitment form accepts user-controlled content in First Name, Last 
 
 **Screenshot 5: Proof of Execution Associated with the Administrative Page**
 
+<img width="959" height="505" alt="image" src="https://github.com/user-attachments/assets/fba3bd8f-89cd-4767-8826-e307d1e18401" />
 
 **Screenshot 6: Non-sensitive Browser Evidence Confirming Execution**
 
+<img width="959" height="505" alt="image" src="https://github.com/user-attachments/assets/9c540d1c-5a81-4140-9d85-96464321ded9" />
 
 ## Impact
 - Unauthorized operations may be possible within the privileges of the affected administrator, depending on application safeguards.
