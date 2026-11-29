@@ -10,7 +10,7 @@ The application uses the `url` query parameter to determine the browser's redire
 
 1. Open the following URL:
    ```text
-   https://redirect.pwnedbox.site/?url=https%3A%2F%2Fwww.postgresql.org%2Fabout%2Fnews%2F
+   https://redirect.pwnedbox.site/
    ```
 2. Observe the browser navigating to `https://www.postgresql.org/about/news/`.
 3. Repeat the request with Burp Suite Proxy enabled.
@@ -28,7 +28,7 @@ The application uses the `url` query parameter to determine the browser's redire
 **Payload Used:**
 
 ```text
-https://redirect.pwnedbox.site/?url=https://bing.com
+https://redirect.pwnedbox.site/?url=https%3a%2f%2fbing%2ecom
 ```
 
 **Screenshot 1:** Original redirect request targeting the PostgreSQL News page.
@@ -43,7 +43,7 @@ https://redirect.pwnedbox.site/?url=https://bing.com
 
 **Screenshot 3:** Successful browser navigation to Bing.
 
-<img width="959" height="506" alt="Screenshot 2026-11-29 155147" src="https://github.com/user-attachments/assets/5ed25152-155a-4b0c-94b6-229b96a54643" />
+<img width="479" height="502" alt="Screenshot 2026-11-29 155115" src="https://github.com/user-attachments/assets/844a1cf5-3418-4be4-9738-145a05004b32" />
 <img width="959" height="506" alt="Screenshot 2026-11-29 155147" src="https://github.com/user-attachments/assets/9c8f6cf6-9942-4f18-ac68-45b947217e14" />
 
 
