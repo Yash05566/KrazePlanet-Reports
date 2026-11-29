@@ -10,32 +10,28 @@ The login workflow accepts a user-controlled redirect destination through the `r
 
 1. Open the following URL in the browser:
    ```text
-   https://validation.pwnedbox.site/?redir=llink?url=/%2f%2f%2f%2f%2f%2fbing%2ecom
+   https://validation.pwnedbox.site/?redir=/messages
    ```
 2. Verify that the login page appears.
 3. Continue the login process using an authorized lab account and inspect the request in Burp Suite.
 4. Examine the redirect destination contained in the request.
 5. Verify whether the browser navigates to `https://www.bing.com`.
 
-## POC (Proof of Concept)
-
 **Payload Used:**
 
 ```text
-https://validation.pwnedbox.site/?redir=llink?url=/%2f%2f%2f%2f%2f%2fbing%2ecom
+https://validation.pwnedbox.site/?redir=llink?url=https://bing.com
 ```
 
-**Screenshot 1:** Login interface and captured redirect request in Burp Suite.
+## POC (Proof of Concept)
 
-<!-- Add screenshot here -->
+**Screenshot 1:** Login workflow with the modified redirect destination.
 
-**Screenshot 2:** Login workflow with the modified redirect destination.
+<img width="959" height="502" alt="image" src="https://github.com/user-attachments/assets/602aea6a-c506-419f-81ee-9ca557ec8fb5" />
 
-<!-- Add screenshot here -->
+**Screenshot 2:** Browser navigation to the external Bing website.
 
-**Screenshot 3:** Browser navigation to the external Bing website.
-
-<!-- Add screenshot here -->
+<img width="959" height="500" alt="image" src="https://github.com/user-attachments/assets/09996a25-3c67-4304-92da-818aafc4e5e2" />
 
 ## Impact
 
