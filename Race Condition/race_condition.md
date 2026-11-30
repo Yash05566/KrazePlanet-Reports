@@ -10,7 +10,7 @@ According to the reported test results, concurrent submissions of the same surve
 
 ## Steps to Reproduce
 
-1. Sign in to the lab using an authorized test account.
+1. Sign in in https://race-condition.pwnedbox.site/ using an authorized test account.
 2. Complete the Account Setup Survey and capture the POST request to `/survey.php` using Burp Suite.
 3. Review the parallel submission test described in the supplied evidence.
 4. Compare the resulting Billing History entries against the intended one-time reward policy.
