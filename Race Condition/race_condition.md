@@ -2,7 +2,7 @@
 Slack - Race Condition Allowing Duplicate Survey Credits
 
 ## Description
-**Affected URL:** https://race-condition.pwnedbox.site/
+**Affected URL:** https://race-condition.pwnedbox.site/signup.php
 
 The application offers a $100 credit reward upon completion of the Account Setup Survey. This reward is intended to be granted once per eligible account.
 
@@ -16,22 +16,23 @@ According to the reported test results, concurrent submissions of the same surve
 4. Compare the resulting Billing History entries against the intended one-time reward policy.
 5. Confirm whether more than one $100 credit was allocated for the same survey.
 
-## POC (Proof of Concept)
-
 **Affected Endpoint:** `/survey.php`
 
 **HTTP Method:** POST
 
+## POC
+
 **Screenshot 1:** Survey completion form and captured submission request.
 
-
+<img width="959" height="504" alt="image" src="https://github.com/user-attachments/assets/e192a22e-b079-4ecb-b359-bf1482205983" />
 
 **Screenshot 2:** Concurrent survey submissions and corresponding server responses.
 
-
+<img width="959" height="502" alt="image" src="https://github.com/user-attachments/assets/615feb21-9f61-4a1b-a756-68328b105946" />
 
 **Screenshot 3:** Billing records containing repeated `Survey completed` entries with `Credited $100` rewards.
 
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/54c38204-7c16-4335-94a2-21a2005d0db5" />
 
 
 ## Impact
