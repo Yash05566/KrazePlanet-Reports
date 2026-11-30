@@ -18,23 +18,31 @@ This weakness compromises the integrity of account security settings and reduces
 4. Assess whether the request enforces effective CSRF protection and additional authentication.
 5. Review the authorized CSRF test results and verify whether the authenticator status changes from Enabled to Disabled.
 
-## POC (Proof of Concept)
-
 **Lab Address:** https://mfa.pwnedbox.site/
 
 **HTTP Method:** POST
 
-**Screenshot 1:** Security settings displaying the active two-factor authentication configuration.
+## POC
 
+**Screenshot 1:** Login credentials.
 
-**Screenshot 2:** CSRF proof of concept generated during the authorized security assessment.
+<img width="242" height="197" alt="image" src="https://github.com/user-attachments/assets/28bc0005-f86c-4c3e-a825-cc6c1b87f0f1" />
 
+**Screenshot 2:** Security settings displaying the active two-factor authentication configuration.
 
-**Screenshot 3:** Browser displaying the result of the CSRF test.
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/12a0232e-84b3-4f3b-a1d4-3b60c82ca3f1" />
 
+**Screenshot 3:** CSRF proof of concept generated during the authorized security assessment.
 
-**Screenshot 4:** Application confirmation indicating that two-factor authentication has been disabled.
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/714ba93d-0bdb-4da2-a903-9784691b8a57" />
 
+**Screenshot 4:** Browser displaying the result of the CSRF test.
+
+<img width="959" height="505" alt="image" src="https://github.com/user-attachments/assets/f5b3b266-b2a0-4b89-82be-c1355056c45a" />
+
+**Screenshot 5:** Application confirmation indicating that two-factor authentication has been disabled.
+
+<img width="959" height="502" alt="image" src="https://github.com/user-attachments/assets/30d73007-6c1f-4023-ae08-03a5fd9177a2" />
 
 ## Impact
 
