@@ -15,23 +15,31 @@ A cross-origin form submission may trigger the deletion workflow if the browser 
 3. Review the captured request and the CSRF proof of concept for missing request authenticity controls.
 4. Reproduce the reported behavior only within the authorized lab and record the resulting account status.
 
-## POC (Proof of Concept)
-
 **Lab Address:** https://privacy.pwnedbox.site/
 
 **HTTP Method:** POST
 
-**Screenshot 1:** Account management interface alongside the captured deletion request.
+## POC 
 
+**Screenshot 1:** Login credentials.
 
-**Screenshot 2:** HTML proof of concept generated for the CSRF assessment.
+<img width="302" height="199" alt="image" src="https://github.com/user-attachments/assets/fd24def4-3ca7-4d67-8862-33f83f0488fa" />
 
+**Screenshot 2:** Account management interface alongside the captured deletion request.
 
-**Screenshot 3:** Proof of concept execution within the authenticated lab session.
+<img width="959" height="502" alt="image" src="https://github.com/user-attachments/assets/754fb472-45e8-4ec3-b641-4e44bd1d3e14" />
 
+**Screenshot 3:** HTML proof of concept generated for the CSRF assessment.
 
-**Screenshot 4:** Sign-in interface displayed following the deletion request.
+<img width="959" height="500" alt="image" src="https://github.com/user-attachments/assets/59c72ad7-6c46-463b-8d72-1179c675379f" />
 
+**Screenshot 4:** Proof of concept execution within the authenticated lab session.
+
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/e5f038b0-33bf-48b6-b346-1b0a4a8294a5" />
+
+**Screenshot 5:** Sign-in interface displayed following the deletion request.
+
+<img width="958" height="505" alt="image" src="https://github.com/user-attachments/assets/53d19a36-97e5-4150-b2fd-79b0f9b6c65a" />
 
 ## Impact
 
