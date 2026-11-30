@@ -16,22 +16,25 @@ The observed behavior suggests that duplicate vote validation and counter update
 4. Execute the grouped requests using the parallel sending option.
 5. Review the responses and compare the definition's vote count before and after the test.
 
-## POC (Proof of Concept)
-
 **Lab Address:** https://cablej.pwnedbox.site/
 
 **HTTP Method:** POST
 
 **Affected Endpoint:** `/vote.php`
 
+## POC 
+
 **Screenshot 1:** Definition interface displaying the original like counter and voting control.
 
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/7981cb6d-89d7-4d7f-bd4c-e127b3477e34" />
 
 **Screenshot 2:** Repeater results showing successful responses to concurrent voting requests.
 
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/83a37ff2-1bfa-4ad8-9194-a56f75acadcf" />
 
-**Screenshot 3:** Definition interface displaying the reported updated like count of 1849.
+**Screenshot 3:** Definition interface displaying the reported updated like count of 1871.
 
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/385a9ae8-704f-4dc6-a2f2-b7b5344559c7" />
 
 ## Impact
 
