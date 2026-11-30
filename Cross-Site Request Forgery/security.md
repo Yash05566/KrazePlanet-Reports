@@ -24,19 +24,26 @@ According to the supplied test results, a Burp Suite-generated CSRF proof of con
 
 **Screenshot 1:** Login credentials.
 
-<img width="383" height="184" alt="image" src="https://github.com/user-attachments/assets/a22f82fa-e774-4429-a307-84695baa7372" />
+<img width="290" height="218" alt="image" src="https://github.com/user-attachments/assets/be524d8b-8fe1-48a6-83e6-7fea751cb071" />
 
 **Screenshot 2:** Captured account password update request in Burp Suite.
 
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/23b7797b-371a-4884-99d7-855e0e0490ee" />
 
 **Screenshot 3:** HTML proof of concept generated for CSRF validation.
+
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/15ba1fa5-30e0-4478-934c-67cfd65596cd" />
 
 
 **Screenshot 4:** Execution of the proof of concept within the authenticated test session.
 
+<img width="959" height="505" alt="image" src="https://github.com/user-attachments/assets/407425a3-3e44-4c70-99dd-ae6051ca3b95" />
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/2ee1870a-5273-4a6f-a333-f897fbb890d7" />
+
 
 **Screenshot 5:** Application response indicating a successful password update.
 
+<img width="959" height="504" alt="image" src="https://github.com/user-attachments/assets/04876775-8d1f-4cae-abbc-be8c6949fd27" />
 
 ## Impact
 
