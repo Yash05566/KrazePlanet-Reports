@@ -16,22 +16,26 @@ According to the supplied test results, a Burp Suite-generated CSRF proof of con
 4. Evaluate the generated proof of concept within the authorized test browser session.
 5. Check the application response and verify whether the test account password was actually updated.
 
-## POC (Proof of Concept)
-
 **Lab Address:** https://security.pwnedbox.site/
 
 **HTTP Method:** POST
 
-**Screenshot 1:** Captured account password update request in Burp Suite.
+## POC
+
+**Screenshot 1:** Login credentials.
+
+<img width="383" height="184" alt="image" src="https://github.com/user-attachments/assets/a22f82fa-e774-4429-a307-84695baa7372" />
+
+**Screenshot 2:** Captured account password update request in Burp Suite.
 
 
-**Screenshot 2:** HTML proof of concept generated for CSRF validation.
+**Screenshot 3:** HTML proof of concept generated for CSRF validation.
 
 
-**Screenshot 3:** Execution of the proof of concept within the authenticated test session.
+**Screenshot 4:** Execution of the proof of concept within the authenticated test session.
 
 
-**Screenshot 4:** Application response indicating a successful password update.
+**Screenshot 5:** Application response indicating a successful password update.
 
 
 ## Impact
