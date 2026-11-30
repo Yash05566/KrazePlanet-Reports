@@ -16,23 +16,32 @@ A cross-site form may submit an email change using an existing authenticated ses
 4. Validate the reported behavior within the authorized test session.
 5. Check whether the registered email address has changed without additional confirmation.
 
-## POC (Proof of Concept)
-
 **Lab Address:** https://preferences.pwnedbox.site/
 
 **HTTP Method:** POST
 
-**Screenshot 1:** Captured email modification request and test account email details.
+## POC
 
+**Screenshot 1:** Login credentials.
 
-**Screenshot 2:** HTML proof of concept generated for the email update operation.
+<img width="259" height="197" alt="image" src="https://github.com/user-attachments/assets/1c2db01f-2e2a-4a46-9534-d92013e4cf59" />
 
+**Screenshot 2:** Captured email modification request and test account email details.
 
-**Screenshot 3:** CSRF validation performed within the authenticated test session.
+<img width="959" height="504" alt="image" src="https://github.com/user-attachments/assets/1e35657a-650e-407f-a29e-eedb0109ce2c" />
 
+**Screenshot 3:** HTML proof of concept generated for the email update operation.
 
-**Screenshot 4:** Application confirmation indicating that the registered email was updated.
+<img width="959" height="504" alt="image" src="https://github.com/user-attachments/assets/ac807294-ad09-4849-8cab-071e3501f06b" />
 
+**Screenshot 4:** CSRF validation performed within in the victim's browser.
+
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/0fa75ace-fbd9-423d-8b72-8c003954864b" />
+<img width="959" height="499" alt="image" src="https://github.com/user-attachments/assets/671266a0-a4c6-4657-8828-73edc9ad4fd0" />
+
+**Screenshot 5:** Application confirmation indicating that the registered email was updated.
+
+<img width="959" height="506" alt="image" src="https://github.com/user-attachments/assets/03946460-08cd-4658-ad62-1330e5180a71" />
 
 ## Impact
 
