@@ -15,18 +15,21 @@ The reported response manipulation caused the browser to display the Enterprise 
 3. Compare the original response with the modified JSON response recorded in the test evidence.
 4. Document the resulting dashboard display and distinguish frontend behavior from server-side authorization.
 
-## POC (Proof of Concept)
-
 **Lab Address:** https://hub.pwnedbox.site/
+
+## POC
 
 **Screenshot 1:** Login transaction showing the original authentication failure.
 
+<img width="959" height="501" alt="image" src="https://github.com/user-attachments/assets/751292a1-d830-4cad-8a75-ca5b5de17273" />
 
 **Screenshot 2:** JSON response comparison captured during the authorized assessment.
 
+<img width="959" height="502" alt="image" src="https://github.com/user-attachments/assets/f93c46ed-62ad-4008-893d-9b33970c5ba8" />
 
 **Screenshot 3:** Enterprise Management Console rendered following the reported response manipulation.
 
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/d38556de-2d9f-47dd-a7fa-e4752bfc963c" />
 
 ## Impact
 
