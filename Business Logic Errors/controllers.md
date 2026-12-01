@@ -15,25 +15,29 @@ The shopping cart appears to permit repeated redemption of the same promotional 
 5. Compare the discount recorded after the initial application with the reported results of seven applications.
 6. Document the final cart calculation and review the lab order confirmation to establish whether the discount persisted through checkout.
 
-## POC (Proof of Concept)
-
 **Lab Address:** https://controllers.pwnedbox.site/
 
 **Coupon Code:** `WELCOME20`
 
 **Reported Endpoint:** `/subdomains/controllers/cart/apply-coupon`
 
+## POC (Proof of Concept)
+
 **Screenshot 1:** Shopping cart displaying the promotional code and single-coupon restriction.
 
+<img width="959" height="505" alt="image" src="https://github.com/user-attachments/assets/000b400a-bbd1-43a9-849a-bb901dc02d63" />
 
 **Screenshot 2:** Captured coupon application request and recorded repeated processing in Burp Suite.
 
+<img width="959" height="500" alt="image" src="https://github.com/user-attachments/assets/14ba950d-6955-489b-b225-e2252ed1df33" />
 
-**Screenshot 3:** Cart calculation showing the reported discount of ₹11,853 against a subtotal of ₹14,999.
+**Screenshot 3:** Cart calculation showing the reported discount against subtotal.
 
+<img width="959" height="468" alt="image" src="https://github.com/user-attachments/assets/15691058-ca7f-4566-85fb-3a777ca2939f" />
 
-**Screenshot 4:** Lab order confirmation documenting the reported acceptance of seven coupon applications.
+**Screenshot 4:** Order Placed.
 
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/ce5498d4-3db5-4052-a35f-90527a3c6a0b" />
 
 ## Impact
 
