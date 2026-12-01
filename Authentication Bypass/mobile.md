@@ -4,7 +4,7 @@ Phone Verification Status Manipulation Through Client-Side Response Handling
 ## Description
 **Affected URL:** https://mobile.pwnedbox.site/
 
-The phone verification workflow appears to rely on a client-visible response when determining whether the verification interface should display a successful result. According to the supplied test report, submitting an incorrect OTP (`123456`) produced a negative verification response containing `"verify": false`.
+The phone verification workflow appears to rely on a client-visible response when determining whether the verification interface should display a successful result. According to the supplied test report, submitting an incorrect OTP (`112233`) produced a negative verification response containing `"verify": false`.
 
 The reported assessment used Burp Suite to examine the application's response handling. Following modification of the response to `"verify": true`, the interface reportedly displayed a verified phone number and allowed navigation to the dashboard.
 
@@ -18,18 +18,22 @@ These observations indicate inconsistent handling of verification results at the
 4. Document the difference between the original and modified verification results shown in the supplied evidence.
 5. Check whether the displayed verification status persists independently of the modified browser response.
 
-## POC (Proof of Concept)
 
 **Lab Address:** https://mobile.pwnedbox.site/
 
+## POC 
+
 **Screenshot 1:** Phone verification interface and unsuccessful OTP response.
 
+<img width="959" height="501" alt="image" src="https://github.com/user-attachments/assets/51530662-01ad-46a1-8128-c8be78e7e048" />
 
-**Screenshot 2:** Comparison of the original and altered verification response values.
+**Screenshot 2:** altered verification response values.
 
+<img width="959" height="502" alt="image" src="https://github.com/user-attachments/assets/3e8f0c5f-a41d-45d9-b494-d7f5887e2b79" />
 
 **Screenshot 3:** Dashboard displaying the reported phone verification status.
 
+<img width="959" height="447" alt="image" src="https://github.com/user-attachments/assets/66008144-6451-4be8-887a-69c5a6ad60c5" />
 
 ## Impact
 
