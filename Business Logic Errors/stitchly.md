@@ -14,23 +14,27 @@ The supplied assessment identifies improper handling of client-supplied product 
 4. Document the outcome of the authorized price validation test, including the resulting cart subtotal.
 5. Review the lab checkout result to determine whether server-side price validation prevents an incorrect order total.
 
-## POC (Proof of Concept)
-
 **Lab Address:** https://stitchly.pwnedbox.site/
 
 **Product URL:** https://stitchly.pwnedbox.site/index.php?action=product&id=13
 
+## POC
+
 **Screenshot 1:** Classic Low-Top Sneakers listed at the original selling price of $95.00.
 
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/91b9704b-0aa4-422b-8dcb-303827e48108" />
 
 **Screenshot 2:** Captured request showing the result of the unit price validation assessment.
 
+<img width="959" height="502" alt="image" src="https://github.com/user-attachments/assets/853b2e58-8351-4afd-a27e-e0bb0f4c3557" />
 
 **Screenshot 3:** Shopping cart displaying the resulting product subtotal after the test.
 
+<img width="959" height="365" alt="image" src="https://github.com/user-attachments/assets/6d8f59dc-8273-41fc-813c-57da04dba6d4" />
 
 **Screenshot 4:** Checkout or order confirmation displaying the final calculated amount, if the test succeeds.
 
+<img width="959" height="363" alt="image" src="https://github.com/user-attachments/assets/9866502b-6f92-40d7-8cd6-ed19a5180078" />
 
 ## Impact
 
