@@ -15,21 +15,25 @@ The Pro subscription workflow appears to accept a client-controlled trial durati
 5. Review the resulting subscription status, expiration date, and Seller Analytics availability.
 6. Confirm whether the extended entitlement persists in the account after refreshing the dashboard.
 
-## POC (Proof of Concept)
-
 **Lab Address:** https://gigboard.pwnedbox.site/
+
+## POC (Proof of Concept)
 
 **Screenshot 1:** Subscription upgrade interface advertising the standard seven-day trial.
 
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/1cf697a9-5b15-4ab6-906b-82a57b03310b" />
 
 **Screenshot 2:** Captured trial request showing the reported modified duration of 365 days.
 
+<img width="959" height="500" alt="image" src="https://github.com/user-attachments/assets/50ca4ea2-584b-4fb5-a4c4-e9a676c5cf73" />
 
 **Screenshot 3:** Trial activation confirmation and availability of premium Seller Analytics.
 
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/9f8b4d41-bb0a-4b04-80a6-316c1ce5b08b" />
 
 **Screenshot 4:** Dashboard displaying the reported trial expiration date of 01 Dec 2027.
 
+<img width="959" height="504" alt="image" src="https://github.com/user-attachments/assets/6267c9e5-cdde-4c17-88e5-9cfac24d6d6a" />
 
 ## Impact
 
