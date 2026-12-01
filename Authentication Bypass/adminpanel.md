@@ -15,18 +15,21 @@ The reported behavior suggests that the interface may rely on an untrusted authe
 3. Review the supplied response manipulation evidence in Burp Suite.
 4. Document the resulting administration interface and determine whether protected resources are independently authorized by the server.
 
-## POC (Proof of Concept)
-
 **Lab Address:** https://adminpanel.pwnedbox.site/
+
+## POC
 
 **Screenshot 1:** Original login response indicating unsuccessful authentication.
 
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/c9781971-0802-4605-9629-e61fdb14eebd" />
 
 **Screenshot 2:** Altered authentication response captured during the authorized assessment.
 
+<img width="959" height="500" alt="image" src="https://github.com/user-attachments/assets/a471c5eb-e2cf-48d0-b854-7b30e1948bad" />
 
 **Screenshot 3:** UPS administration interface displaying shipment-related information following the test.
 
+<img width="959" height="500" alt="image" src="https://github.com/user-attachments/assets/2e56880f-61c5-43e1-86f6-1f94aa967b69" />
 
 ## Impact
 
