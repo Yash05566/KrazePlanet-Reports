@@ -14,20 +14,23 @@ The Harbor registry interface appears to accept an altered authentication respon
 4. Document the resulting dashboard presentation and determine whether the displayed information originates from protected server resources or local browser state.
 5. Record any independently verified authorization failures using only authorized test data.
 
-## POC (Proof of Concept)
-
 **Lab Address:** https://airforce.pwnedbox.site/
 
 **Affected Endpoint:** `/api/v2.0/users/current`
 
+## POC (Proof of Concept)
+
 **Screenshot 1:** Current-user endpoint returning an unauthorized authentication result.
 
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/dca1157f-96c0-4ef0-9ad6-1f95cbb8c6fe" />
 
 **Screenshot 2:** Altered authentication response captured during the assessment.
 
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/ff5194c9-8109-4e38-a62f-8141cc00e457" />
 
 **Screenshot 3:** Harbor registry dashboard displaying project and repository information.
 
+<img width="958" height="506" alt="image" src="https://github.com/user-attachments/assets/aa754b5e-daa2-484e-abee-f5a67cd3ef66" />
 
 ## Impact
 
