@@ -10,21 +10,25 @@ ContentForge reportedly accepts negative article quantities during order process
 
 1. Open https://marketplace.pwnedbox.site/ and sign in using an authorized test account.
 2. Add the **1500 Words ($100.00)** and **1000 Words ($70.00)** packages to the order builder.
-3. Navigate to the order review page and record the original total of $170.00 and wallet balance of $300.00.
+3. Navigate to the order review page and record the original total of $170.00.
 4. Review the purchase request in Burp Suite and assess whether the server rejects invalid quantities during the authorized negative-quantity test.
 5. Compare the resulting order record and wallet balance against the original values. Record the actual outcome without assuming that a displayed total represents a completed transaction.
 
-## POC (Proof of Concept)
-
 **Lab Address:** https://marketplace.pwnedbox.site/
+
+## POC (Proof of Concept)
 
 **Screenshot 1:** Order review interface displaying both article packages and the original $170.00 total.
 
+<img width="959" height="502" alt="image" src="https://github.com/user-attachments/assets/57a41b97-e029-413b-80a0-094cf300272b" />
 
 **Screenshot 2:** Captured request demonstrating the quantity validation assessment.
 
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/f6e68d83-2345-48f4-af77-e3eb567c1904" />
 
 **Screenshot 3:** Resulting order status, calculated total, and wallet balance following the test.
+
+<img width="959" height="407" alt="image" src="https://github.com/user-attachments/assets/ca55f9e1-6536-4831-804c-84c3a5578892" />
 
 
 ## Impact
