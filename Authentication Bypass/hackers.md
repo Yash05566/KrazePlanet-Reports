@@ -4,9 +4,9 @@ Email Verification State Manipulation During Account Registration
 ## Description
 **Affected URL:** https://hackers.pwnedbox.site/
 
-The registration workflow appears to rely on the verification response when determining whether a newly registered account has completed email verification. According to the supplied assessment, an unsuccessful verification attempt was subsequently displayed as successful following modification of the response in the browser's testing environment.
+The application improperly handles email verification responses during account registration. Modifying an unsuccessful verification response using Burp Suite allows the interface to display the email as verified without a valid OTP.
 
-This behavior suggests insufficient separation between the verification interface and the authoritative account verification state. The observed result does not independently establish that the backend permanently marked the email address as verified. Additional evidence is necessary to distinguish a presentation-layer issue from a server-side verification bypass.
+This indicates weak verification-state handling, although server-side verification bypass requires further confirmation.
 
 ## Steps to Reproduce
 
@@ -15,17 +15,21 @@ This behavior suggests insufficient separation between the verification interfac
 3. Review the captured verification response and the reported response manipulation in Burp Suite.
 4. Document the resulting registration interface and determine whether the reported verification state persists independently of the modified response.
 
-## POC (Proof of Concept)
-
 **Lab Address:** https://hackers.pwnedbox.site/
+
+## POC
 
 **Screenshot 1:** Registration verification interface displaying an unsuccessful code validation attempt.
 
+<img width="959" height="506" alt="image" src="https://github.com/user-attachments/assets/3f97cbe1-cfaf-46d4-9d32-441b6d51b0a9" />
 
 **Screenshot 2:** Captured verification response showing the reported change in the success indicator.
 
+<img width="959" height="502" alt="image" src="https://github.com/user-attachments/assets/fc69d559-5cac-4dce-bc64-e8ee4e725043" />
 
 **Screenshot 3:** Registration completion interface displaying the reported verified email status.
+
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/01ee6643-e196-4f45-882c-f310e2e67390" />
 
 
 ## Impact
