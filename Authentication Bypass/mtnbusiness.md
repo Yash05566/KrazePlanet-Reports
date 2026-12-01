@@ -14,23 +14,27 @@ The application appears to trust modified login response data when rendering the
 4. Record the resulting dashboard state and determine whether the displayed account information corresponds to the authorized test account.
 5. Verify whether the server independently enforces authentication and account ownership on protected resources.
 
-## POC (Proof of Concept)
-
 **Lab Address:** https://mtnbusiness.pwnedbox.site/
 
 **Affected Endpoint:** `/app/login`
 
+## POC
+
 **Screenshot 1:** Successful authentication response displaying test account information.
 
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/58ed6a39-59f3-42bf-b475-fad97dcdde79" />
 
 **Screenshot 2:** Rejected login attempt with invalid credentials.
 
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/752ee0e3-7c9c-4081-966d-f74370ef8075" />
 
 **Screenshot 3:** Response data associated with the reported authentication assessment.
 
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/a19b1257-62bc-45a2-894b-e8c6206dd99e" />
 
 **Screenshot 4:** MoMAD dashboard displaying account details, wallet balance and campaign information.
 
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/366f4d10-190d-445e-ad7d-db3223fad05b" />
 
 ## Impact
 
