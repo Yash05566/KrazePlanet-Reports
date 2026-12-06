@@ -15,17 +15,19 @@ The MovieXchange application reportedly displays an authenticated dashboard afte
 5. Record the visible DCP Catalog and POS Terminals options.
 6. Distinguish dashboard visibility from actual server-side access to protected functionality.
 
-## POC (Proof of Concept)
-
 **Lab Address:** https://login.pwnedbox.site/
 
 **Affected Parameter:** `view`
 
+## POC (Proof of Concept)
+
 **Screenshot 1:** Forgot Password page before testing the view parameter.
 
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/0d1db0c9-2924-435a-a611-c74cb3279ffa" />
 
 **Screenshot 2:** MovieXchange dashboard showing Guest Operator and the Partner role after the reported test.
 
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/cebc26d1-b1d5-4d9b-bb37-140a48264aab" />
 
 ## Impact
 
