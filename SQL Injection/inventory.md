@@ -4,6 +4,8 @@ Potential Time-Based Blind SQL Injection in Student Records Search
 ## Description
 **Affected URL:** https://inventory.pwnedbox.site/
 
+**Affected Parameter:** `search`
+
 The student directory search appears susceptible to time-based blind SQL injection through the GET parameter `search`. The reported test produced an approximately ten-second response delay, suggesting that search input may be incorporated into an unsafe database query.
 
 ## Steps to Reproduce
@@ -18,17 +20,13 @@ The student directory search appears susceptible to time-based blind SQL injecti
 
 ## POC (Proof of Concept)
 
-**Lab Address:** https://inventory.pwnedbox.site/
-
-**HTTP Method:** GET
-
-**Affected Parameter:** `search`
-
 **Screenshot 1:** Student search page and captured GET request showing the search parameter.
 
+<img width="959" height="500" alt="image" src="https://github.com/user-attachments/assets/183fad9d-c89c-47c1-be73-e42dfbff4883" />
 
 **Screenshot 2:** Burp Intruder results showing the approximately ten-second response delay.
 
+<img width="959" height="505" alt="image" src="https://github.com/user-attachments/assets/46683919-6c83-48d1-b1bf-93da4cc5fa36" />
 
 ## Impact
 
