@@ -4,6 +4,8 @@ Potential Time-Based Blind SQL Injection in Automattic Comment Settings
 ## Description
 **Affected URL:** https://moderation.pwnedbox.site/
 
+**Affected Parameter:** `acctid`
+
 The comment settings feature appears vulnerable to Time-Based Blind SQL Injection through the GET parameter `acctid`. Reported testing produced a response delay of approximately 10–15 seconds, suggesting that account identifiers may be handled through unsafe database queries.
 
 ## Steps to Reproduce
@@ -18,17 +20,13 @@ The comment settings feature appears vulnerable to Time-Based Blind SQL Injectio
 
 ## POC (Proof of Concept)
 
-**Lab Address:** https://moderation.pwnedbox.site/
-
-**HTTP Method:** GET
-
-**Affected Parameter:** `acctid`
-
 **Screenshot 1:** Comment settings page and captured GET request showing the account ID parameter.
 
+<img width="959" height="502" alt="image" src="https://github.com/user-attachments/assets/db20e32a-9121-4411-ae38-fe59e32d3602" />
 
 **Screenshot 2:** Burp Suite Intruder results showing the delayed server response.
 
+<img width="959" height="502" alt="image" src="https://github.com/user-attachments/assets/84988bc8-d1da-4a53-a0e6-539d5be69695" />
 
 ## Impact
 
