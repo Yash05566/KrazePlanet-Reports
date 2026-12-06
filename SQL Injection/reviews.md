@@ -4,6 +4,8 @@ Potential Time-Based SQL Injection in Review Comments
 ## Description
 **Affected URL:** https://reviews.pwnedbox.site/
 
+**Affected Parameter:** `comment`
+
 The review comment functionality appears susceptible to time-based SQL Injection through the POST parameter `comment`. The reported assessment identified a significant response delay when testing SQL expressions, suggesting that comment input may be incorporated into an unsafe database query.
 
 ## Steps to Reproduce
@@ -17,17 +19,13 @@ The review comment functionality appears susceptible to time-based SQL Injection
 
 ## POC (Proof of Concept)
 
-**Lab Address:** https://reviews.pwnedbox.site/
-
-**HTTP Method:** POST
-
-**Affected Parameter:** `comment`
-
 **Screenshot 1:** Review comment form and captured POST request in Burp Suite.
 
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/c8f6ac69-52e0-421d-a9e3-287e7fdd193d" />
 
 **Screenshot 2:** Intruder results showing the SQL Injection test and delayed response.
 
+<img width="959" height="501" alt="image" src="https://github.com/user-attachments/assets/10abf6a1-6f7f-4023-80a7-851cdd37f1b8" />
 
 ## Impact
 
@@ -40,5 +38,3 @@ The review comment functionality appears susceptible to time-based SQL Injection
 - Use prepared statements with bound parameters for all comment insertion queries.
 - Apply server-side input validation and handle database errors without exposing internal query details.
 - Restrict database account permissions to the operations required by the comment functionality.
-
-The reported timing difference suggests a potential vulnerability, but the exact query type and access to database records require further confirmation.
