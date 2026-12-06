@@ -4,6 +4,8 @@ Potential Time-Based SQL Injection in Book Search
 ## Description
 **Affected URL:** https://library.pwnedbox.site/
 
+**Affected Parameter:** `q`
+
 The book search feature appears susceptible to SQL Injection through the GET parameter `q`. The reported testing produced an approximately ten-second response delay, suggesting that search input may be incorporated into a database query without proper parameterization.
 
 ## Steps to Reproduce
@@ -17,17 +19,13 @@ The book search feature appears susceptible to SQL Injection through the GET par
 
 ## POC (Proof of Concept)
 
-**Lab Address:** https://library.pwnedbox.site/
-
-**HTTP Method:** GET
-
-**Affected Parameter:** `q`
-
 **Screenshot 1:** Book search page and captured GET request showing the `q` parameter.
 
+<img width="959" height="503" alt="image" src="https://github.com/user-attachments/assets/d146b777-cc81-4acf-9256-dd23ca071bc7" />
 
 **Screenshot 2:** Burp Intruder results showing the approximately ten-second response delay.
 
+<img width="959" height="500" alt="image" src="https://github.com/user-attachments/assets/c86e94e3-7bff-4c6d-a3fa-68a7f7a61acb" />
 
 ## Impact
 
